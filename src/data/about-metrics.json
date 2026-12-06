@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-12-06",
   "npm": {
     "@su-record/vibe": {
-      "totalDownloads": 127502,
-      "lastMonth": 18974,
+      "totalDownloads": 132275,
+      "lastMonth": 17678,
       "since": "2025-11-17"
     },
     "@su-record/hi-ai": {
-      "totalDownloads": 4149,
-      "lastMonth": 130,
+      "totalDownloads": 4204,
+      "lastMonth": 146,
       "since": "2025-07-05"
     }
   },
